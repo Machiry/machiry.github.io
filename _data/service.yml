@@ -57,7 +57,7 @@ program_committees:
     check:
       - https://raid{yyyy}.github.io/
   - name: WOOT
-    years: [2024, 2023, 2022]
+    years: [2027, 2024, 2023, 2022]
     check:
       - https://www.usenix.org/conference/woot{yy}/call-for-papers
   - name: EuroSec
